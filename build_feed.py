@@ -62,7 +62,7 @@ for ep in eps:
 
 art = eps[0]["thumb"] if eps else ""
 feed = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0">
   <channel>
     <title>R Consortium (unofficial audio)</title>
     <link>https://www.youtube.com/@rconsortium</link>
@@ -72,6 +72,8 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
     <itunes:author>R Consortium</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <podcast:block>yes</podcast:block>
+    <googleplay:block>yes</googleplay:block>
     {f'<itunes:image href="{e(art)}"/>' if art else ''}
 {chr(10).join(items)}
   </channel>
