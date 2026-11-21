@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>R Consortium (unofficial audio)</title>
+    <link>https://www.youtube.com/@rconsortium</link>
+    <atom:link href="https://triehl.github.io/rconsortium-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Personal audio-only feed of R Consortium YouTube talks.</description>
+    <language>en</language>
+    <itunes:author>R Consortium</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://i.ytimg.com/vi/YTK3QF0p2RM/hqdefault.jpg"/>
+    <item>
+      <title>Self-Documenting Shiny Applications with GitHub Actions, ChatGPT, and Playwright MCP</title>
+      <guid isPermaLink="false">yt:YTK3QF0p2RM</guid>
+      <link>https://www.youtube.com/watch?v=YTK3QF0p2RM</link>
+      <pubDate>Fri, 20 Nov 2026 20:00:04 +0000</pubDate>
+      <description>From R+AI 2026
+
+Speaker: Ashley Geldmeier, Data Scientist I, ACES
+
+Abstract
+When you build a Shiny application with Golem, you can structure it a lot like an R package. You can write tests with testthat, document your functions with roxygen2, and keep things like a README, NEWS file, and user guide alongside the code. That is great until the application starts changing faster than the documentation does.
+
+In this talk, I’ll show how GitHub Actions, the ChatGPT API, and Playwright MCP can work together to handle a lot of that maintenance automatically. That includes updating documentation and tests, checking whether user workflows have changed, and creating new tutorial videos when they are actually needed. The goal is to spend less time chasing documentation updates and more time improving the application, while still keeping everything aligned with the code.
+
+Bio
+I am a data scientist who loves solving problems that scale. I build tools and systems that help teams stop starting from scratch so they can focus on higher value work. I blend data science, software engineering, and automation to drive reproducibility, process optimization, transparency, and reliable model outputs. My goals are to enable better decisions and remove process bottlenecks. I work mainly with R, Python, and SQL.
+
+Resources
+R+AI 2026: https://rconsortium.github.io/RplusAI_website/
+Talk Abstract and Bio: https://rconsortium.github.io/RplusAI_website/Abstracts.html#ashley-geldmeier
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=YTK3QF0p2RM</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/YTK3QF0p2RM.mp3" length="17619308" type="audio/mpeg"/>
+      <itunes:duration>00:24:28</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/YTK3QF0p2RM/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>From Prompts to Pipelines: Building Auditable Human–AI Workflows for Evidence Synthesis in R</title>
+      <guid isPermaLink="false">yt:NHB4VrT9BtM</guid>
+      <link>https://www.youtube.com/watch?v=NHB4VrT9BtM</link>
+      <pubDate>Fri, 20 Nov 2026 17:00:39 +0000</pubDate>
+      <description>From R+AI 2026
+
+Speaker: Maciej Cabanski, Data Analysis and R Specialist
+
+Abstract
+Large language models can accelerate evidence synthesis, but using them responsibly requires more than writing good prompts. This talk presents an R-based workflow for integrating LLMs into systematic review processes while preserving reproducibility, traceability, and human oversight. I will show how LLM-assisted screening, full-text assessment, structured data extraction, and normalization of concepts for narrative synthesis can be embedded in a reproducible targets pipeline, with prompt templates, structured JSON outputs, caching, validation checks, evidence quotation, and reviewer-facing quality-control reports. The talk focuses on practical lessons from building an auditable human-in-the-loop workflow and on design patterns that can help researchers move from isolated LLM calls toward more reliable and inspectable AI-assisted research pipelines.
+
+Bio
+Maciej is an R programmer and data scientist specializing in research design, reproducibility, and automation.
+
+His work focuses on designing reproducible analytical workflows that combine methodological rigour with statistical programming and software engineering. He develops end-to-end R pipelines for clinical and social science studies, as well as evidence synthesis, using tools such as targets, Quarto, and renv.
+
+His recent projects integrate large language models into systematic review workflows, with particular emphasis on screening assistance, structured evidence extraction, validation, human oversight, and methodological transparency.
+
+He holds a master’s degree in psychology and has co-authored peer-reviewed scientific publications.
+
+His professional interests lie at the intersection of research methodology, research software engineering, and philosophy of science, with a current focus on developing transparent, reproducible, and auditable human–AI research workflows.
+
+Resources
+R+AI 2026: https://rconsortium.github.io/RplusAI_website/
+Talk Abstract and Bio: https://rconsortium.github.io/RplusAI_website/Abstracts.html#maciej-cabanski
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=NHB4VrT9BtM</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/NHB4VrT9BtM.mp3" length="18025100" type="audio/mpeg"/>
+      <itunes:duration>00:25:02</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/NHB4VrT9BtM/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>Turtles All the Way Down: Recursive Language Models in R</title>
+      <guid isPermaLink="false">yt:zy3rPObqvok</guid>
+      <link>https://www.youtube.com/watch?v=zy3rPObqvok</link>
+      <pubDate>Fri, 20 Nov 2026 14:00:32 +0000</pubDate>
+      <description>From R+AI 2026
+
+Speaker: Troy Hernandez, Founder and CEO, cornball.ai
+
+Abstract
+corteza is an LLM agent harness on CRAN. It answers the question, “What if we put an LLM in the R console instead of the command line?” In the literature, CodeAct and Recursive Language Models name this shape; in the market, Prime Agent.
+
+The test case is ARC-AGI-3. With one prompt, corteza scored an official 98.6% on the public set with Claude Opus 5 and 100% with GPT-6 Astra, ahead of Prime Agent’s 95.5%. ARC’s adapter also scores 100% with Astra, but the metrics hide that corteza’s run was better. I’ll show the 894-helper workspace the model built mid-game.
+
+The second recursion is the development loop. This experiment gave corteza a lessons store and thorough tracing of every R call, a dataset about the harness. saber gives an agent the same view of corteza’s code. Next, corteza analyzes data about its own harness and changes it.
+
+Bio
+Troy Hernandez is founder and CEO of cornball.ai, where he builds AI tooling in R. Since February 2026 he has published 25 CRAN packages and counting, including corteza, an LLM agent runtime that runs the model inside a live R session.
+
+He earned his PhD in Statistics from the University of Illinois at Chicago in 2013, with a focus on applied machine learning, following an MS in Statistics and undergraduate degrees in mathematics and philosophy. Before founding cornball.ai he spent seven years at IBM as an Executive Architect and open source analytics evangelist, and worked as a data scientist at Civis Analytics, VivaKi, and Sears Holdings. He was a postdoctoral researcher at Tsinghua University and an AI advisor and mentor to NASA’s Frontier Development Lab. His research has appeared in PLoS ONE, the Journal of Computational Biology, and Transportation Research Record.
+
+Troy has organized the Chicago R User Group since 2016, mentors early-career data scientists and developers, and shares his work through talks, tutorials, and posts at cornball.ai and troyhernandez.com.
+
+Resources
+R+AI 2026: https://rconsortium.github.io/RplusAI_website/
+Talk Abstract and Bio: https://rconsortium.github.io/RplusAI_website/Abstracts.html#troy-hernandez
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=zy3rPObqvok</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/zy3rPObqvok.mp3" length="13452812" type="audio/mpeg"/>
+      <itunes:duration>00:18:41</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/zy3rPObqvok/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>50 lines of code to rebuild Claude Code in R</title>
+      <guid isPermaLink="false">yt:ueRRjDxD4sk</guid>
+      <link>https://www.youtube.com/watch?v=ueRRjDxD4sk</link>
+      <pubDate>Fri, 20 Nov 2026 13:00:09 +0000</pubDate>
+      <description>From R+AI 2026
+
+Speaker: Joseph Barbier, Yellow Sunflower
+
+Abstract
+Claude Code can feel like a complex piece of software, but its core ideas are surprisingly simple. In this talk, I’ll show how to rebuild its essential features in about 50 lines of R code. The result is a small coding agent that can read files, edit code, run commands, and ask for confirmation when needed.
+
+We’ll walk through how it works and see how a simple loop and a few tools are enough to build a coding agent. Along the way, I’ll show how much ellmer handles for us, why it makes R a powerful environment for experimenting with AI agents, and how you can use these ideas to start building your own AI tools in R.
+
+Bio
+Joseph Barbier is a data consultant and open-source developer. Through Yellow Sunflower, he helps teams build simpler, more reproducible data workflows. He works primarily with Python, R, and Typst, with a particular interest in data visualization, reporting and accessibility.
+
+Resources
+R+AI 2026: https://rconsortium.github.io/RplusAI_website/
+Talk Abstract and Bio: https://rconsortium.github.io/RplusAI_website/Abstracts.html#joseph-barbier
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=ueRRjDxD4sk</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/ueRRjDxD4sk.mp3" length="14332364" type="audio/mpeg"/>
+      <itunes:duration>00:19:54</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/ueRRjDxD4sk/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>To prompt or not to prompt? Why agentic AI is not the panacea.</title>
+      <guid isPermaLink="false">yt:HR7YY1Luvdc</guid>
+      <link>https://www.youtube.com/watch?v=HR7YY1Luvdc</link>
+      <pubDate>Thu, 19 Nov 2026 23:00:21 +0000</pubDate>
+      <description>From R+AI 2026
+
+Speaker: Diana Pholo, Machine Learning Data Scientist (Research)
+
+Abstract
+Agentic AI is everywhere in 2026, with 40% of enterprise apps expected to embed AI agents by year-end. Every new feature feels like reaching for an agent by default, because the tooling makes it so easy.
+
+At the same time, Gartner forecasts 40% of agentic AI projects may be cancelled by 2027 due to unclear value and huge costs. This lightning talk cuts through the noise by discussing the following: what agents actually are, the levels of autonomy worth knowing, and when a simple prompt or rule beats an agent outright.
+
+Bio
+Diana Pholo Stone is a Congolese data scientist and researcher, whose passion is to harness artificial intelligence to address real-world challenges, particularly in Africa.
+
+She holds a Doctorate of Computing degree from the Tshwane University of Technology and currently works in a South African governmental agency while pursuing a post-doctoral fellowship.
+
+Her professional experience spans data science, predictive analytics, natural language processing, and the development of intelligent solutions that support evidence-based decision-making.
+
+Beyond her technical career, Diana is passionate about education, mentorship, and empowering African communities through technology. She believes in making complex knowledge accessible and creating opportunities for others to thrive.
+
+She also has a full-time job as a Chief-Mom-Officer.
+
+Resources
+R+AI 2026: https://rconsortium.github.io/RplusAI_website/
+Talk Abstract and Bio: https://rconsortium.github.io/RplusAI_website/Abstracts.html#diana-pholo
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=HR7YY1Luvdc</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/HR7YY1Luvdc.mp3" length="5248268" type="audio/mpeg"/>
+      <itunes:duration>00:07:17</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/HR7YY1Luvdc/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>From Statistical Models to Generative AI: Why Statistical Thinking Still Matters in the R+AI Era</title>
+      <guid isPermaLink="false">yt:SV8mT7KIAKI</guid>
+      <link>https://www.youtube.com/watch?v=SV8mT7KIAKI</link>
+      <pubDate>Thu, 19 Nov 2026 21:00:29 +0000</pubDate>
+      <description>From R+AI 2026
+
+Speakers: Sahana Prasad, Guest Faculty, BITS-WILP, Pilani (India); Sharanya Prasad, Senior Product Manager, Amazon Web Services
+
+Abstract
+Generative AI is rapidly changing how we work with data and write analytical code, including within the R ecosystem. Yet, as AI becomes increasingly capable of generating code, models, visualizations, and analytical narratives, the need for statistical thinking becomes more important—not less.
+
+This talk explores how foundational statistical principles can guide the responsible and effective use of Generative AI in data analysis with R. Through practical examples, we will examine situations in which AI-generated analyses can produce plausible but misleading conclusions, including issues related to data quality, sampling, uncertainty, correlation and causation, model assumptions, bias, and interpretation.
+
+The session will demonstrate how R can serve not merely as a coding environment, but as a tool for independently validating, reproducing, and critically evaluating AI-generated analytical results. We will also consider how the roles of statisticians and data analysts are evolving as AI increasingly participates in the analytical workflow.
+
+The central message is simple: AI can generate code and analytical insights, but statistical thinking remains essential for determining whether those insights are valid, meaningful, and fit for decision-making.
+
+Bio
+Sahana Prasad brings more than 35 years of experience across academia, government and industry. She teaches and writes about data science and statistics using R, and has mentored researchers and trained faculty in applied analytics. Her books have been published by Springer Nature and Apress. She is also a recipient of the World Bank Statistical Capacity Building Award. Her work rests on one conviction: statistics earns its keep only when people can understand it, use it and trust it. She regularly publishes in Indian newspapers on varied topics.
+
+Co-Presenter bio
+Sharanya is a Senior Product Manager at Amazon Web Services building cybersecurity products. She has a background in networking and cloud having worked at Cisco, HPE previously.
+
+She has experience in cybersecurity, cloud, networking, wireless, and SDWAN and AI, who has led suites of products in the consumer, SMB, and enterprise verticals to deliver business results.
+
+Past Startup founder and believe in being a student and learning for life!
+
+I love to work in environments where I can solve some challenging and meaningful problems, own the solutions end-to-end and work alongside passionate and smart people.
+
+Resources
+R+AI 2026: https://rconsortium.github.io/RplusAI_website/
+Talk Abstract and Bio: https://rconsortium.github.io/RplusAI_website/Abstracts.html#sahana-prasad
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=SV8mT7KIAKI</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/SV8mT7KIAKI.mp3" length="15315020" type="audio/mpeg"/>
+      <itunes:duration>00:21:16</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/SV8mT7KIAKI/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>Beyond the Prompt</title>
+      <guid isPermaLink="false">yt:UuhXXIa7Ddg</guid>
+      <link>https://www.youtube.com/watch?v=UuhXXIa7Ddg</link>
+      <pubDate>Thu, 19 Nov 2026 17:00:37 +0000</pubDate>
+      <description>From R+AI 2026
+
+Speaker: Mine Çetinkaya-Rundel, Professor of the Practice, Department of Statistical Science, Duke University; Senior Developer Advocate, Posit, PBC
+
+Abstract
+AI tools can generate a polished ggplot, scaffold a Quarto report, and debug a dplyr pipeline in seconds. Should students still learn to do these things themselves? I argue yes—and that teaching programming and reproducible workflows is more important than ever. When AI produces plausible code freely, students must be able to assess whether it works as intended, recognize when an analysis quietly goes wrong, and structure their work so every step can be verified. Programming also teaches students to think with data: to ask sharper questions, understand what data can and cannot answer, and reason rigorously about uncertainty and models. Drawing on experience designing introductory data science courses, this talk reframes programming as a pathway to statistical thinking rather than syntax acquisition. Through concrete examples, it explores assignments and assessments that reward genuine understanding and prepare students to use AI critically, reproducibly, and responsibly.
+
+Bio
+Mine Çetinkaya-Rundel is Professor of the Practice in the Department of Statistical Science at Duke University and Senior Developer Advocate at Posit, PBC, as well as an affiliated faculty member in the Computational Media, Arts, and Cultures program at Duke University. Her work is dedicated to advancing innovation in statistics and data science pedagogy, focusing particularly on computing, reproducible research, student-centered learning, and open-source education. She emphasizes integrating computation into the undergraduate statistics curriculum, employing reproducible research methodologies, and analyzing real and complex datasets.
+
+Resources
+R+AI 2026: https://rconsortium.github.io/RplusAI_website/
+Talk Abstract and Bio: https://rconsortium.github.io/RplusAI_website/Abstracts.html#mine-cetinkaya-rundel
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=UuhXXIa7Ddg</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/UuhXXIa7Ddg.mp3" length="36566828" type="audio/mpeg"/>
+      <itunes:duration>00:50:47</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/UuhXXIa7Ddg/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>Friction Worth Keeping: What Keeps Us Human When AI Makes Everything Easy</title>
+      <guid isPermaLink="false">yt:efwMAosu2-g</guid>
+      <link>https://www.youtube.com/watch?v=efwMAosu2-g</link>
+      <pubDate>Thu, 19 Nov 2026 15:00:28 +0000</pubDate>
+      <description>From R+AI 2026
+
+Full title: Opening Keynote: Friction Worth Keeping: What Keeps Us Human When AI Makes Everything Easy
+
+Speaker: Andrew Heiss, Ph.D., Assistant Professor of International Politics and Policy, Georgetown University in Qatar
+
+Abstract
+Generative AI removes friction. Need a poster for an event? Slides for stakeholders? An R package to access an API? An answer for a problem set? A feature requiring major refactoring? It’s all a prompt away. Incidental, frustrating friction is disappearing.
+
+But not all friction is bad. Some friction is formative and central to the human experience. Struggling to learn develops skills and expertise. Creating things slowly gives us time to reflect and develop taste. Working through hard problems builds understanding and judgment. Contributing to a community builds trust.
+
+AI can eliminate all kinds of friction, producing output that looks polished and convincing whether it’s grounded in human understanding or hollow underneath. How can we tell what friction is worth keeping? This talk explores the difference between friction that gets in our way and friction that makes us who we are, and what keeps us human when our work becomes effortless.
+
+Bio
+Andrew Heiss is an assistant professor of international politics and policy at the Edmund A. Walsh School of Foreign Service at Georgetown University in Qatar. Before moving to Qatar, he was an assistant professor at the Andrew Young School of Policy Studies at Georgia State University. He received his Ph.D. in public policy and political science from Duke University’s Sanford School of Public Policy in 2017.
+
+His research examines how international NGOs work in authoritarian countries. He received the 2016–2018 Emerging Scholar Dissertation Award from the International Society for Third Sector Research (ISTR). He also works in public administration and policy, nonprofit management, international relations, and comparative politics.
+
+He teaches quantitative research methods and data science, program evaluation and causal inference, data visualization, economics, and science communication. He is a certified RStudio instructor and a Posit Academy mentor.
+
+Resources
+R+AI 2026: https://rconsortium.github.io/RplusAI_website/
+Talk Abstract and Bio: https://rconsortium.github.io/RplusAI_website/Abstracts.html#andrew-heiss
+Heiss main site: https://www.andrewheiss.com/
+Heiss blog: https://www.andrewheiss.com/blog/2026/11/10/r-ai-keynote-friction/
+Slides: https://www.andrewheiss.com/blog/2026/11/10/r-ai-keynote-friction/slides.html#/title-slide
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=efwMAosu2-g</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/efwMAosu2-g.mp3" length="40692428" type="audio/mpeg"/>
+      <itunes:duration>00:56:31</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/efwMAosu2-g/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>Shipping R-Powered Drug Discovery Models as Apps on an Enterprise AI/Data PlatformUntitled</title>
+      <guid isPermaLink="false">yt:xX3TxlrkAV8</guid>
+      <link>https://www.youtube.com/watch?v=xX3TxlrkAV8</link>
+      <pubDate>Wed, 18 Nov 2026 21:48:12 +0000</pubDate>
+      <description>From R+AI 2026
+
+Full title: From Lab to Production: Shipping R-Powered Drug Discovery Models as Apps on an Enterprise AI/Data Platform
+
+Speaker: Chanin Nantasenamat, PhD, Lead Developer Advocate, Snowflake
+
+Description
+Most machine learning models built in R for drug discovery never leave the researcher’s laptop. This talk is a case study of taking R-based models from exploratory lab code to a governed, production AI application on an enterprise data platform.
+
+At the center is the R pipeline: reproducible data preprocessing, molecular feature engineering, model training, and scoring, packaged to run reliably against enterprise data. I’ll show how this pipeline is version-controlled, containerized, and served behind a Streamlit frontend so scientists can query predictions without touching code.
+
+I’ll also cover the realities of shipping AI in a regulated domain: secure deployment, private or managed models that keep proprietary chemistry in-house, production monitoring, and cost control at scale. Attendees will leave with a concrete blueprint for operationalizing R machine learning, plus the practices that make R pipelines reproducible, auditable, and trusted in a regulated environment.
+
+BIo
+Chanin Nantasenamat, PhD is a Lead Developer Advocate at Snowflake, where he creates educational content on building data and AI applications with Streamlit and Snowflake. He recently co-developed the Coursera course “Fast Prototyping of GenAI Apps with Streamlit,” part of a DeepLearning.AI × Snowflake collaboration empowering developers to build GenAI applications. Chanin launched the social learning initiatives 30 Days of Streamlit and 30 Days of AI, which had helped introduced developers on building data and AI apps.
+
+Before entering tech, Chanin was a full Professor of Bioinformatics, where he applied Python and R to computational drug discovery. He published extensively on machine learning research in this field, authoring 141 research articles, 21 review articles, and 6 book chapters. He has also presented at the R User Group at the Harvard Data Science Initiative.
+
+Chanin is the creator of the Data Professor YouTube channel, with an audience of 220,000 subscribers. His 400+ videos (including dedicated playlists on R 101, R Data Science, and R Shiny) have earned over 10 million views. He has also created tutorials for the freeCodeCamp channel that amassed more than 2 million views. Together, his work bridges rigorous research, hands-on teaching, and a thriving open-source community.
+
+Resources
+R+AI 2026: https://rconsortium.github.io/RplusAI_website/
+Talk Abstract and Bio: https://rconsortium.github.io/RplusAI_website/workshops.html#from-lab-to-production
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=xX3TxlrkAV8</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/xX3TxlrkAV8.mp3" length="46199852" type="audio/mpeg"/>
+      <itunes:duration>01:04:10</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/xX3TxlrkAV8/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>Enterprise AI Governance: Privacy, Zero Trust, Observability in Agentic AI Systems</title>
+      <guid isPermaLink="false">yt:_458G8tHUAE</guid>
+      <link>https://www.youtube.com/watch?v=_458G8tHUAE</link>
+      <pubDate>Tue, 17 Nov 2026 20:11:14 +0000</pubDate>
+      <description>From R+AI 2026
+
+Full title: Enterprise AI Governance and Secure Grounding: Privacy, Zero Trust, and Observability in Agentic AI Systems
+
+Speaker: Karthik Chandrasekaran, Principal Engineering Manager, Microsoft
+
+Abstract
+Deploying production-grade Copilot and agentic systems requires moving beyond basic prompt engineering to tackle complex challenges in data privacy, access control, and system observability. When AI agents dynamically query enterprise data stores and invoke external tools, traditional security boundaries quickly break down.
+
+This session explores proven architectural patterns for enforcing Zero Trust security, privacy-preserving retrieval, and robust observability across enterprise AI platforms. Attendees will discover how to implement secure grounding layers that prevent data leakage and ensure granular access control during vector search and context retrieval. We will also examine strategies for continuous evaluation, tracking prompt and tool regressions, and monitoring system latency and performance at scale.
+
+Whether integrated with Python microservices, R-based analytics platforms, or hybrid enterprise architectures, attendees will gain actionable frameworks to build, deploy, and govern secure, transparent, and resilient AI systems in production.
+
+Resources
+R+AI 2026: https://rconsortium.github.io/RplusAI_website/
+Talk Abstract and Bio: https://rconsortium.github.io/RplusAI_website/Abstracts.html#karthik-chandrasekaran
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=_458G8tHUAE</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/_458G8tHUAE.mp3" length="13587596" type="audio/mpeg"/>
+      <itunes:duration>00:18:52</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/_458G8tHUAE/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>Sustaining R: Investing in the People, Infrastructure, and Community Behind R UPDATED</title>
+      <guid isPermaLink="false">yt:LH2oDSjoo28</guid>
+      <link>https://www.youtube.com/watch?v=LH2oDSjoo28</link>
+      <pubDate>Tue, 13 Oct 2026 15:23:47 +0000</pubDate>
+      <description>R Core / R Foundation panel discussion
+
+The R Consortium hosted a panel discussion with Simon Urbanek (R Core | R Foundation President), Kurt Hornik (R Core | R Foundation Vice-President), and Heather Turner (R Core | R Foundation Board Member) on what it takes to keep R healthy for the long term: technical foundations, the next generation of contributors, and the institutions that support the project.
+
+R’s success has created a sustainability challenge. Time-limited grants such as the Sovereign Tech Fund and the Research Software Maintenance Fund are addressing accumulated technical work and expanding the people able to do that work, while recognition such as the Rousseeuw Prize underscores the value of that stewardship. Those investments do not last forever. 
+
+This session looks at why long-term support still matters, and what the community can do.
+
+Speakers
+
+Simon Urbanek — R Core | R Foundation President
+
+Simon Urbanek is a member of R Core, President of the R Foundation, and an Associate Professor in Statistics at the University of Auckland. He has been closely involved in work supported by the Sovereign Tech Fund to modernize R’s technical foundations, including maintainability, supply-chain security, and portability.
+
+Kurt Hornik — R Core | R Foundation Vice-President
+
+Kurt Hornik is a member of R Core and Vice-President of the R Foundation. He is Professor of Statistics and Mathematics at WU Vienna, where he chairs the Department of Finance, Accounting and Statistics. He has been a principal architect and maintainer of CRAN for more than 25 years. His research focuses on computational statistics, statistical and machine learning, and statistical computing.
+
+Heather Turner — R Core | R Foundation Board Member
+
+Heather Turner is a member of R Core and a member of the R Foundation board. She leads work supported by the Research Software Maintenance Fund to grow pathways into contributing to base R, including contributor infrastructure, mentoring, and community events such as R Dev Days and sprints.
+
+R Foundation
+
+Main R Foundation Site: https://www.r-project.org/foundation/
+Blog: https://blog.r-project.org/
+Contribute to R: https://contributor.r-project.org/
+Support the R Foundation: https://www.r-project.org/foundation/donations.html
+
+R Consortium Resources
+
+Main R Consortium Site: https://www.r-consortium.org/ 
+R Consortium webinars: https://r-consortium.org/webinars/webinars.html
+Blog: https://r-consortium.org/blog/
+LinkedIn: https://www.linkedin.com/company/r-consortium/
+
+https://www.youtube.com/watch?v=LH2oDSjoo28</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/LH2oDSjoo28.mp3" length="45486476" type="audio/mpeg"/>
+      <itunes:duration>01:03:11</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/LH2oDSjoo28/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>Voices in the Code: A Story about People, Their Values, and the Algorithm They Made</title>
+      <guid isPermaLink="false">yt:tMJRUuwWVIE</guid>
+      <link>https://www.youtube.com/watch?v=tMJRUuwWVIE</link>
+      <pubDate>Mon, 22 Jun 2026 15:30:14 +0000</pubDate>
+      <description>R/Medicine 2026 Demo
+
+David Robinson, OpenAI
+
+Today policymakers and scholars are seeking better ways to share the moral decisionmaking within high stakes software — exploring ideas like public participation, transparency, forecasting, and algorithmic audits. But there are few real examples of those techniques in use. In Voices in the Code, scholar David G. Robinson tells the story of how one community built a life-and-death algorithm in a relatively inclusive, accountable way. Between 2004 and 2014, a diverse group of patients, surgeons, clinicians, data scientists, public officials and advocates collaborated and compromised to build a new transplant matching algorithm – a system to offer donated kidneys to particular patients from the U.S. national waiting list.
+
+Resources
+R/Medicine: https://rconsortium.github.io/RMedicine_website/
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=tMJRUuwWVIE</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/tMJRUuwWVIE.mp3" length="41608268" type="audio/mpeg"/>
+      <itunes:duration>00:57:47</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/tMJRUuwWVIE/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>Care and Feeding of Your Biostats Team: Scaling best practices in a large hybrid SAS/R team</title>
+      <guid isPermaLink="false">yt:5iE9rpJr410</guid>
+      <link>https://www.youtube.com/watch?v=5iE9rpJr410</link>
+      <pubDate>Fri, 19 Jun 2026 15:30:02 +0000</pubDate>
+      <description>R/Medicine 2026
+
+John Ehrlinger | Cleveland Clinic
+
+The Cardiovascular Outcomes Registries and Research (CORR) group at Cleveland Clinic supports observational cardiovascular outcomes research, producing 75–100 peer-reviewed manuscripts per year from 19 core staff — and scaling to that size exposes every shortcut that worked when one person held the workflow in their head. Our core deliverable is the Analysis Report: each hypothesis maps to a statistical approach, each approach to a SAS or R job, and outputs are manually assembled into a document researchers use to write papers. At this scale, inconsistency in report structure is a production problem, not an aesthetic one. We describe a framework mapping SAS conventions to R equivalents: batch jobs to Quarto documents, reducing the manual collation step; a shared macro library to internal R packages (ggRandomForests, hvtiPlotR, hvtiRutilities) standardizing ggplot2 themes and utilities; informal environment tracking to RStudio Projects with renv; and a 25-year social contract of naming conventions and folder standards we are reinforcing with automated checks — moving toward “trust, but verify.” The underlying motivation is reducing manual and cognitive load so biostatisticians can focus on science, making good practice the natural path for SAS and R users alike. We share what is working, where we have gaps, and how framing these investments as production reliability rather than methodological idealism changed conversations with leadership and colleagues.
+
+Resources
+Main repo: https://github.com/ehrlinger
+Slides: https://github.com/ehrlinger/CareFeedingBiostats
+R/Medicine: https://rconsortium.github.io/RMedicine_website/
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=5iE9rpJr410</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/5iE9rpJr410.mp3" length="12279500" type="audio/mpeg"/>
+      <itunes:duration>00:17:03</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/5iE9rpJr410/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>AI-Assisted Authoring of an Open-Access Portuguese Biostatistics Book in Quarto and R</title>
+      <guid isPermaLink="false">yt:XdXX0cFgbGA</guid>
+      <link>https://www.youtube.com/watch?v=XdXX0cFgbGA</link>
+      <pubDate>Thu, 18 Jun 2026 17:30:30 +0000</pubDate>
+      <description>R/Medicine 2026
+
+Audrei Pavanello &amp; Leonardo Pestillo de Oliveira, Cesumar Institute of Science, Technology and Innovation
+
+Teaching biostatistics to healthcare doctoral students presents a persistent challenge: students need rigorous statistical foundations, practical R skills, and real-world health data applications, but few open-access resources address all three simultaneously, particularly in Portuguese. This talk describes the development of “Bioestatística Aplicada à Saúde usando R,” a free, open-access biostatistics book built with Quarto and R, covering tidyverse data wrangling, ggplot2 visualization, hypothesis testing, regression modeling, psychometric analysis, and text mining with LLMs. All examples use real hospital admission data from DATASUS, Brazil’s public health information system. The book was developed using an AI-assisted authoring workflow powered by Claude Code, which substantially accelerated the production of reproducible code examples, chapter structure, and Quarto formatting. We discuss how this workflow was implemented, where it helped most, and its limitations for technical educational content requiring domain expertise. The resulting book is published via Zenodo (DOI: 10.5281/zenodo.18458781), hosted on GitHub Pages, and used in a PhD-level Health Promotion program. We argue that AI-assisted authoring, when anchored in subject-matter expertise, offers a reproducible model for developing open educational resources in R, particularly for non-English-speaking research communities underserved by existing materials.
+
+Resources
+Free book: https://audreipavanello.github.io/bioestatistica_r/
+R/Medicine: https://rconsortium.github.io/RMedicine_website/
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=XdXX0cFgbGA</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/XdXX0cFgbGA.mp3" length="6827660" type="audio/mpeg"/>
+      <itunes:duration>00:09:29</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/XdXX0cFgbGA/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>Report Agent: An LLM-Powered Framework for Automated Shell-to-Code Report Generation</title>
+      <guid isPermaLink="false">yt:pxtzm6iN_Dg</guid>
+      <link>https://www.youtube.com/watch?v=pxtzm6iN_Dg</link>
+      <pubDate>Thu, 18 Jun 2026 15:30:17 +0000</pubDate>
+      <description>R/Medicine 2026
+
+Lucie Zhang, Genentech
+
+The development of clinical Tables, Listings, and Graphs (TLGs) from Statistical Analysis Plan (SAP) shells remains a labor-intensive and error-prone step in statistical programming workflows. Although the pharmaverse ecosystem has improved clinical reporting infrastructure, programmers still manually translate narrative shell specifications into executable R code, introducing inefficiencies, variability across programmers, and increased quality-control burden.
+
+To address this challenge, we developed TLG-Agent for clinical research, this is an LLM-driven framework that automates the conversion of shell specifications into reproducible R code. TLG-Agent parses shell content—including titles, footnotes, table structure, column definitions, and summary statistics—and converts these elements into structured prompts for a Large Language Model. The generated code is executed within a controlled environment to produce TLG outputs, while an interactive R Shiny interface allows users to review prompts, inspect AI-generated code, and preview results in a transparent workflow.
+
+In a proof-of-concept evaluation using a baseline demographics shell, TLG-Agent reproduced expected table layouts and summary statistics. Preliminary results suggest reduced development time, improved programming consistency, and strong potential for integrating LLM-based agents into clinical reporting workflows.
+
+Resources
+R/Medicine: https://rconsortium.github.io/RMedicine_website/
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=pxtzm6iN_Dg</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/pxtzm6iN_Dg.mp3" length="7280684" type="audio/mpeg"/>
+      <itunes:duration>00:10:07</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/pxtzm6iN_Dg/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>From Prompt to Proof: Governing LLM Intelligence in Pharma with Snowflake and Shiny</title>
+      <guid isPermaLink="false">yt:yOpvAm1JAkc</guid>
+      <link>https://www.youtube.com/watch?v=yOpvAm1JAkc</link>
+      <pubDate>Wed, 17 Jun 2026 15:30:38 +0000</pubDate>
+      <description>R/Medicine 2026
+
+Tanya Cashorali, TCB Analytics
+
+This talk presents a production-ready AI architecture for generating defensible competitive and clinical intelligence in the pharmaceutical industry. While large language models can summarize biomedical content, healthcare decisions demand traceability, source attribution, and reproducibility. We demonstrate how to transform LLM outputs into governed, auditable, and reusable insights aligned with real-world regulatory and strategic requirements.
+
+Our approach separates probabilistic AI reasoning from deterministic data execution. The intelligence pipeline lives natively in Snowflake and is exposed through REST API endpoints, making it fully language agnostic. R, Python, or other clients can interface with the same services while keeping the user interface decoupled from orchestration and core logic.
+
+We showcase LLM-based question classification, structured entity extraction, semantic caching with embeddings, knowledge graph execution for grounded retrieval, and source-aware integration with PubMed and ClinicalTrials.gov. A Shiny interface deployed with Posit Team demonstrates how human-in-the-loop validation, audit trails, and versioned knowledge objects can support institutional memory and continuous monitoring. Attendees will learn reproducible design patterns for building trustworthy, scalable AI systems in regulated healthcare environments.
+
+Resources
+R/Medicine: https://rconsortium.github.io/RMedicine_website/
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=yOpvAm1JAkc</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/yOpvAm1JAkc.mp3" length="9540044" type="audio/mpeg"/>
+      <itunes:duration>00:13:15</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/yOpvAm1JAkc/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>Toggling Between Traditional and Chat-Based Data Filters in Shiny</title>
+      <guid isPermaLink="false">yt:eElUrSF_Jhg</guid>
+      <link>https://www.youtube.com/watch?v=eElUrSF_Jhg</link>
+      <pubDate>Tue, 16 Jun 2026 17:30:32 +0000</pubDate>
+      <description>R/Medicine 2026
+
+Alex Zajichek, Cleveland Clinic
+
+Packages like {ellmer} and {querychat} have opened new doors for how users can interact with data within Shiny applications. In this talk, we’ll provide a brief introduction to these packages, explain their clever advantages for data security and statistical integrity, and provide an example of how to implement a toggle in the application’s user interface (UI) to enable the user to switch between traditional data filters and an LLM-based chat interface for filtering map, table, and plot components in the context of the Hospital Readmissions Reduction Program (HRRP).
+
+Resources
+Main Repo: https://github.com/centralstatz/hospital_readmissions_explorer
+Slides: https://www.zajichekstats.com/presentations/toggling-between-traditional-and-chat-based-data-filters/
+R/Medicine: https://rconsortium.github.io/RMedicine_website/
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=eElUrSF_Jhg</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/eElUrSF_Jhg.mp3" length="5811308" type="audio/mpeg"/>
+      <itunes:duration>00:08:04</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/eElUrSF_Jhg/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>CougarStats: An Interactive R-Based Platform for Applied Health Data Science</title>
+      <guid isPermaLink="false">yt:yt_kU1vnAZQ</guid>
+      <link>https://www.youtube.com/watch?v=yt_kU1vnAZQ</link>
+      <pubDate>Tue, 16 Jun 2026 15:30:18 +0000</pubDate>
+      <description>R/Medicine 2026
+
+Ashok Krishnamurthy &amp; Darren Law Yan Lun, Mount Royal University
+
+CougarStats (www.cougarstats.ca) is a web-based analytical platform designed to support applied health data science workflows using the R ecosystem. The application enables biomedical researchers and health analysts to explore datasets, fit statistical and predictive models, and generate publication-ready visualizations through an intuitive browser interface. Emphasis is placed on transparent computation, reproducibility, and interactive model exploration so that users can move efficiently from raw clinical or population health data to interpretable insights. By lowering technical barriers while exposing the underlying R logic,
+
+CougarStats also serves as a practical bridge for attendees seeking to strengthen their R proficiency in real-world health analytics contexts. This presentation demonstrates how the platform can be used to accelerate exploratory analysis, generate data visualizations, and enhance methodological understanding in health data science settings.
+
+Resources
+CougarStats: https://www.cougarstats.ca/
+R/Medicine: https://rconsortium.github.io/RMedicine_website/
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=yt_kU1vnAZQ</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/yt_kU1vnAZQ.mp3" length="6543404" type="audio/mpeg"/>
+      <itunes:duration>00:09:05</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/yt_kU1vnAZQ/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>Not Invented Here: balancing unique software needs vs out-of-box (almost) perfect generic solution</title>
+      <guid isPermaLink="false">yt:nWUbsZa10aE</guid>
+      <link>https://www.youtube.com/watch?v=nWUbsZa10aE</link>
+      <pubDate>Mon, 15 Jun 2026 17:30:16 +0000</pubDate>
+      <description>R/Medicine 2026
+
+Dror Berel, Consultant
+
+Biomedical Researchers face persistent tension between building bespoke software solutions and adopting existing frameworks. This “Not Invented Here” (NIH) syndrome often leads to costly reinvention, yet unique regulatory and scientific demands sometimes justify custom approaches. This presentation examines this balance through Teal, Pharmavers’ open-source framework for clinical trial reporting. Teal’s “module-first” architecture provides a validated foundation while enabling domain-specific customization through modular components. The Module-First approach features four key characteristics: Reusability through study-agnostic analytical modules; Configuration-Driven customization via YAML rather than code changes; Rapid Deployment by combining existing modules; and Unified Experience through a meta-UI framework providing linked data filtering, standardized reporting, and consistent user experience. This significantly reduces development time while maintaining quality and consistency. Through real-world examples, I demonstrate how this approach addresses regulatory compliance, data traceability, and cross-functional collaboration requirements. The presentation explores three critical decision points for developers: when to build versus adopt; how to evaluate “almost perfect” solutions; and strategies for extending generic frameworks without compromising validation or maintainability.
+
+Resources
+Speaker&#x27;s Repo: https://github.com/drorberel
+R/Medicine: https://rconsortium.github.io/RMedicine_website/
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=nWUbsZa10aE</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/nWUbsZa10aE.mp3" length="14211404" type="audio/mpeg"/>
+      <itunes:duration>00:19:44</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/nWUbsZa10aE/hqdefault.jpg"/>
+    </item>
+    <item>
+      <title>MetaInsight v7: A Comprehensive and Reproducible Shiny App for Network Meta-analysis</title>
+      <guid isPermaLink="false">yt:uMLz5sb6Qlg</guid>
+      <link>https://www.youtube.com/watch?v=uMLz5sb6Qlg</link>
+      <pubDate>Mon, 15 Jun 2026 15:30:27 +0000</pubDate>
+      <description>R/Medicine 2026
+
+Simon Smart, University of Leicester
+
+Network meta-analysis (NMA) enables comparisons between treatments in different studies, even when no direct comparisons have been made, thereby determining the ‘best’ intervention for patients. Researchers may lack the statistical knowledge or programming expertise to conduct NMA in R, limiting uptake of cutting-edge methods. MetaInsight is an R Shiny web app that was developed to enable NMA to be conducted through a user-friendly interface and has been cited over 300 times.
+
+We present a major update (https://crsu.shinyapps.io/MetaInsight_Scholar/) focussed on enabling reproducibility by refactoring the app using the shinyscholar template. Now analyses can be stored permanently, either as a Quarto or html document and also saved and restored from disk. Additionally, we have improved the quality of plot downloads, added the option to upload risk of bias data, developed a new interface for excluding studies from sensitivity analyses, made models refit automatically and enabled data exports to the CINeMA app (Confidence in Network Meta-Analysis). As a side product of enabling reproducibility, the functionality of the app is made available as an R package, providing a simple interface to the various R packages used to conduct NMA.
+
+The talk will demonstrate the new features whilst conducting a NMA in MetaInsight and discuss some of the challenges associated with refactoring an existing codebase and developing apps that analyse data uploaded by users.
+
+Resources
+Main repo: https://crsu.shinyapps.io/MetaInsight_Scholar/
+R/Medicine: https://rconsortium.github.io/RMedicine_website/
+R Consortium: https://www.r-consortium.org/
+
+https://www.youtube.com/watch?v=uMLz5sb6Qlg</description>
+      <enclosure url="https://github.com/triehl/rconsortium-podcast/releases/download/episodes/uMLz5sb6Qlg.mp3" length="12598028" type="audio/mpeg"/>
+      <itunes:duration>00:17:30</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/uMLz5sb6Qlg/hqdefault.jpg"/>
+    </item>
+  </channel>
+</rss>
