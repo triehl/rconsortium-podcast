@@ -14,7 +14,7 @@
     <itunes:image href="https://triehl.github.io/rconsortium-podcast/cover.jpg"/>
     <image><url>https://triehl.github.io/rconsortium-podcast/cover.jpg</url><title>R Consortium + posit::conf (unofficial audio)</title><link>https://www.youtube.com/@rconsortium</link></image>
     <item>
-      <title>Building the Future of Data Science &amp; AI with Posit + AWS | Jagjit Dhaliwal | posit::conf(2026)</title>
+      <title>Posit::conf: Building the Future of Data Science &amp; AI with Posit + AWS | Jagjit Dhaliwal</title>
       <guid isPermaLink="false">yt:DuyXLYlZGbQ</guid>
       <link>https://www.youtube.com/watch?v=DuyXLYlZGbQ</link>
       <pubDate>Fri, 04 Dec 2026 20:45:14 +0000</pubDate>
@@ -37,7 +37,7 @@ https://www.youtube.com/watch?v=DuyXLYlZGbQ</description>
       <itunes:image href="https://i.ytimg.com/vi/DuyXLYlZGbQ/hqdefault.jpg"/>
     </item>
     <item>
-      <title>How to Be Clear When You Can’t Be Certain | Christine Zhang | posit::conf(2026)</title>
+      <title>Posit::conf: How to Be Clear When You Can’t Be Certain | Christine Zhang</title>
       <guid isPermaLink="false">yt:OLnLiTqemKE</guid>
       <link>https://www.youtube.com/watch?v=OLnLiTqemKE</link>
       <pubDate>Thu, 03 Dec 2026 14:00:16 +0000</pubDate>
@@ -73,7 +73,7 @@ https://www.youtube.com/watch?v=OLnLiTqemKE</description>
       <itunes:image href="https://i.ytimg.com/vi/OLnLiTqemKE/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Navigating the Agentic Future | Wes McKinney | posit::conf(2026)</title>
+      <title>Posit::conf: Navigating the Agentic Future | Wes McKinney</title>
       <guid isPermaLink="false">yt:IeGGdMRDv9A</guid>
       <link>https://www.youtube.com/watch?v=IeGGdMRDv9A</link>
       <pubDate>Thu, 03 Dec 2026 14:00:03 +0000</pubDate>
@@ -108,7 +108,7 @@ https://www.youtube.com/watch?v=IeGGdMRDv9A</description>
       <itunes:image href="https://i.ytimg.com/vi/IeGGdMRDv9A/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Pint Sized Presentations from Posit People | posit::conf(2026)</title>
+      <title>Posit::conf: Pint Sized Presentations from Posit People</title>
       <guid isPermaLink="false">yt:RaGVJf44_oo</guid>
       <link>https://www.youtube.com/watch?v=RaGVJf44_oo</link>
       <pubDate>Thu, 03 Dec 2026 14:00:03 +0000</pubDate>
@@ -141,7 +141,7 @@ https://www.youtube.com/watch?v=RaGVJf44_oo</description>
       <itunes:image href="https://i.ytimg.com/vi/RaGVJf44_oo/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Correct, reproducible, and transparent data agents | Sara Altman &amp; Simon Couch | posit::conf(2026)</title>
+      <title>Posit::conf: Correct, reproducible, and transparent data agents | Sara Altman &amp; Simon Couch</title>
       <guid isPermaLink="false">yt:QhWhz2V1jaw</guid>
       <link>https://www.youtube.com/watch?v=QhWhz2V1jaw</link>
       <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
@@ -178,7 +178,7 @@ https://www.youtube.com/watch?v=QhWhz2V1jaw</description>
       <itunes:image href="https://i.ytimg.com/vi/QhWhz2V1jaw/hqdefault.jpg"/>
     </item>
     <item>
-      <title>From Experimentation to Trusted Production: A Practical Framework for R+AI in Regulated Industries</title>
+      <title>R+AI: From Experimentation to Trusted Production: A Practical Framework for R+AI in Regulated Industries</title>
       <guid isPermaLink="false">yt:9l6-bJ5MCNc</guid>
       <link>https://www.youtube.com/watch?v=9l6-bJ5MCNc</link>
       <pubDate>Tue, 01 Dec 2026 16:00:32 +0000</pubDate>
@@ -203,7 +203,7 @@ https://www.youtube.com/watch?v=9l6-bJ5MCNc</description>
       <itunes:image href="https://i.ytimg.com/vi/9l6-bJ5MCNc/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Keep your R workflow in the big AI picture</title>
+      <title>R+AI: Keep your R workflow in the big AI picture</title>
       <guid isPermaLink="false">yt:Kf5E_BZ2z9I</guid>
       <link>https://www.youtube.com/watch?v=Kf5E_BZ2z9I</link>
       <pubDate>Tue, 01 Dec 2026 14:00:33 +0000</pubDate>
@@ -234,7 +234,7 @@ https://www.youtube.com/watch?v=Kf5E_BZ2z9I</description>
       <itunes:image href="https://i.ytimg.com/vi/Kf5E_BZ2z9I/hqdefault.jpg"/>
     </item>
     <item>
-      <title>anvl - Accelerated array computing for R</title>
+      <title>R+AI: anvl - Accelerated array computing for R</title>
       <guid isPermaLink="false">yt:P0x9CrMUwfg</guid>
       <link>https://www.youtube.com/watch?v=P0x9CrMUwfg</link>
       <pubDate>Mon, 30 Nov 2026 19:00:11 +0000</pubDate>
@@ -261,7 +261,7 @@ https://www.youtube.com/watch?v=P0x9CrMUwfg</description>
       <itunes:image href="https://i.ytimg.com/vi/P0x9CrMUwfg/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Two Languages, One Conversation: An LLM-Powered R Shiny App served by a Python API</title>
+      <title>R+AI: Two Languages, One Conversation: An LLM-Powered R Shiny App served by a Python API</title>
       <guid isPermaLink="false">yt:XyRWu-ziTaU</guid>
       <link>https://www.youtube.com/watch?v=XyRWu-ziTaU</link>
       <pubDate>Mon, 30 Nov 2026 18:00:00 +0000</pubDate>
@@ -292,7 +292,7 @@ https://www.youtube.com/watch?v=XyRWu-ziTaU</description>
       <itunes:image href="https://i.ytimg.com/vi/XyRWu-ziTaU/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Bridging Structured &amp; Unstructured Regulatory Data in R</title>
+      <title>R+AI: Bridging Structured &amp; Unstructured Regulatory Data in R</title>
       <guid isPermaLink="false">yt:GsTUkXtnEZk</guid>
       <link>https://www.youtube.com/watch?v=GsTUkXtnEZk</link>
       <pubDate>Mon, 30 Nov 2026 16:00:12 +0000</pubDate>
@@ -319,7 +319,7 @@ https://www.youtube.com/watch?v=GsTUkXtnEZk</description>
       <itunes:image href="https://i.ytimg.com/vi/GsTUkXtnEZk/hqdefault.jpg"/>
     </item>
     <item>
-      <title>R-Native Private AI for Sensitive Data: Secure Analysis and Code Modernization</title>
+      <title>R+AI: R-Native Private AI for Sensitive Data: Secure Analysis and Code Modernization</title>
       <guid isPermaLink="false">yt:xHDd2s14ep4</guid>
       <link>https://www.youtube.com/watch?v=xHDd2s14ep4</link>
       <pubDate>Mon, 30 Nov 2026 13:00:08 +0000</pubDate>
@@ -359,7 +359,7 @@ https://www.youtube.com/watch?v=xHDd2s14ep4</description>
       <itunes:image href="https://i.ytimg.com/vi/xHDd2s14ep4/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Where Does AI Fit in R Package Risk-Based Assessment? Working Session Toward a Community Whitepaper</title>
+      <title>R+AI: Where Does AI Fit in R Package Risk-Based Assessment? Working Session Toward a Community Whitepaper</title>
       <guid isPermaLink="false">yt:uK28TJjhQHo</guid>
       <link>https://www.youtube.com/watch?v=uK28TJjhQHo</link>
       <pubDate>Mon, 23 Nov 2026 21:00:26 +0000</pubDate>
@@ -405,7 +405,7 @@ https://www.youtube.com/watch?v=uK28TJjhQHo</description>
       <itunes:image href="https://i.ytimg.com/vi/uK28TJjhQHo/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Utilizing Reproducible Agents in RStudio - A Researcher’s Toolkit</title>
+      <title>R+AI: Utilizing Reproducible Agents in RStudio - A Researcher’s Toolkit</title>
       <guid isPermaLink="false">yt:FlHKiBAK8n4</guid>
       <link>https://www.youtube.com/watch?v=FlHKiBAK8n4</link>
       <pubDate>Mon, 23 Nov 2026 18:00:33 +0000</pubDate>
@@ -432,7 +432,7 @@ https://www.youtube.com/watch?v=FlHKiBAK8n4</description>
       <itunes:image href="https://i.ytimg.com/vi/FlHKiBAK8n4/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Agentic Compactness: Measuring the Cost of Machine Learning Workflows in R</title>
+      <title>R+AI: Agentic Compactness: Measuring the Cost of Machine Learning Workflows in R</title>
       <guid isPermaLink="false">yt:cKv_Tkzo1mE</guid>
       <link>https://www.youtube.com/watch?v=cKv_Tkzo1mE</link>
       <pubDate>Mon, 23 Nov 2026 15:00:06 +0000</pubDate>
@@ -462,7 +462,7 @@ https://www.youtube.com/watch?v=cKv_Tkzo1mE</description>
       <itunes:image href="https://i.ytimg.com/vi/cKv_Tkzo1mE/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Ten Agents, 8GB of RAM, and Ten Dollars a Month</title>
+      <title>R+AI: Ten Agents, 8GB of RAM, and Ten Dollars a Month</title>
       <guid isPermaLink="false">yt:LpofIL8Fmqk</guid>
       <link>https://www.youtube.com/watch?v=LpofIL8Fmqk</link>
       <pubDate>Mon, 23 Nov 2026 13:00:24 +0000</pubDate>
@@ -499,7 +499,7 @@ https://www.youtube.com/watch?v=LpofIL8Fmqk</description>
       <itunes:image href="https://i.ytimg.com/vi/LpofIL8Fmqk/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Self-Documenting Shiny Applications with GitHub Actions, ChatGPT, and Playwright MCP</title>
+      <title>R+AI: Self-Documenting Shiny Applications with GitHub Actions, ChatGPT, and Playwright MCP</title>
       <guid isPermaLink="false">yt:YTK3QF0p2RM</guid>
       <link>https://www.youtube.com/watch?v=YTK3QF0p2RM</link>
       <pubDate>Fri, 20 Nov 2026 20:00:04 +0000</pubDate>
@@ -526,7 +526,7 @@ https://www.youtube.com/watch?v=YTK3QF0p2RM</description>
       <itunes:image href="https://i.ytimg.com/vi/YTK3QF0p2RM/hqdefault.jpg"/>
     </item>
     <item>
-      <title>From Prompts to Pipelines: Building Auditable Human–AI Workflows for Evidence Synthesis in R</title>
+      <title>R+AI: From Prompts to Pipelines: Building Auditable Human–AI Workflows for Evidence Synthesis in R</title>
       <guid isPermaLink="false">yt:NHB4VrT9BtM</guid>
       <link>https://www.youtube.com/watch?v=NHB4VrT9BtM</link>
       <pubDate>Fri, 20 Nov 2026 17:00:39 +0000</pubDate>
@@ -559,7 +559,7 @@ https://www.youtube.com/watch?v=NHB4VrT9BtM</description>
       <itunes:image href="https://i.ytimg.com/vi/NHB4VrT9BtM/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Turtles All the Way Down: Recursive Language Models in R</title>
+      <title>R+AI: Turtles All the Way Down: Recursive Language Models in R</title>
       <guid isPermaLink="false">yt:zy3rPObqvok</guid>
       <link>https://www.youtube.com/watch?v=zy3rPObqvok</link>
       <pubDate>Fri, 20 Nov 2026 14:00:32 +0000</pubDate>
@@ -592,7 +592,7 @@ https://www.youtube.com/watch?v=zy3rPObqvok</description>
       <itunes:image href="https://i.ytimg.com/vi/zy3rPObqvok/hqdefault.jpg"/>
     </item>
     <item>
-      <title>50 lines of code to rebuild Claude Code in R</title>
+      <title>R+AI: 50 lines of code to rebuild Claude Code in R</title>
       <guid isPermaLink="false">yt:ueRRjDxD4sk</guid>
       <link>https://www.youtube.com/watch?v=ueRRjDxD4sk</link>
       <pubDate>Fri, 20 Nov 2026 13:00:09 +0000</pubDate>
@@ -619,7 +619,7 @@ https://www.youtube.com/watch?v=ueRRjDxD4sk</description>
       <itunes:image href="https://i.ytimg.com/vi/ueRRjDxD4sk/hqdefault.jpg"/>
     </item>
     <item>
-      <title>To prompt or not to prompt? Why agentic AI is not the panacea.</title>
+      <title>R+AI: To prompt or not to prompt? Why agentic AI is not the panacea.</title>
       <guid isPermaLink="false">yt:HR7YY1Luvdc</guid>
       <link>https://www.youtube.com/watch?v=HR7YY1Luvdc</link>
       <pubDate>Thu, 19 Nov 2026 23:00:21 +0000</pubDate>
@@ -654,7 +654,7 @@ https://www.youtube.com/watch?v=HR7YY1Luvdc</description>
       <itunes:image href="https://i.ytimg.com/vi/HR7YY1Luvdc/hqdefault.jpg"/>
     </item>
     <item>
-      <title>From Statistical Models to Generative AI: Why Statistical Thinking Still Matters in the R+AI Era</title>
+      <title>R+AI: From Statistical Models to Generative AI: Why Statistical Thinking Still Matters in the R+AI Era</title>
       <guid isPermaLink="false">yt:SV8mT7KIAKI</guid>
       <link>https://www.youtube.com/watch?v=SV8mT7KIAKI</link>
       <pubDate>Thu, 19 Nov 2026 21:00:29 +0000</pubDate>
@@ -694,7 +694,7 @@ https://www.youtube.com/watch?v=SV8mT7KIAKI</description>
       <itunes:image href="https://i.ytimg.com/vi/SV8mT7KIAKI/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Beyond the Prompt</title>
+      <title>R+AI: Beyond the Prompt</title>
       <guid isPermaLink="false">yt:UuhXXIa7Ddg</guid>
       <link>https://www.youtube.com/watch?v=UuhXXIa7Ddg</link>
       <pubDate>Thu, 19 Nov 2026 17:00:37 +0000</pubDate>
@@ -719,7 +719,7 @@ https://www.youtube.com/watch?v=UuhXXIa7Ddg</description>
       <itunes:image href="https://i.ytimg.com/vi/UuhXXIa7Ddg/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Friction Worth Keeping: What Keeps Us Human When AI Makes Everything Easy</title>
+      <title>R+AI: Friction Worth Keeping: What Keeps Us Human When AI Makes Everything Easy</title>
       <guid isPermaLink="false">yt:efwMAosu2-g</guid>
       <link>https://www.youtube.com/watch?v=efwMAosu2-g</link>
       <pubDate>Thu, 19 Nov 2026 15:00:28 +0000</pubDate>
@@ -757,7 +757,7 @@ https://www.youtube.com/watch?v=efwMAosu2-g</description>
       <itunes:image href="https://i.ytimg.com/vi/efwMAosu2-g/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Shipping R-Powered Drug Discovery Models as Apps on an Enterprise AI/Data PlatformUntitled</title>
+      <title>R+AI: Shipping R-Powered Drug Discovery Models as Apps on an Enterprise AI/Data PlatformUntitled</title>
       <guid isPermaLink="false">yt:xX3TxlrkAV8</guid>
       <link>https://www.youtube.com/watch?v=xX3TxlrkAV8</link>
       <pubDate>Wed, 18 Nov 2026 21:48:12 +0000</pubDate>
@@ -792,7 +792,7 @@ https://www.youtube.com/watch?v=xX3TxlrkAV8</description>
       <itunes:image href="https://i.ytimg.com/vi/xX3TxlrkAV8/hqdefault.jpg"/>
     </item>
     <item>
-      <title>Enterprise AI Governance: Privacy, Zero Trust, Observability in Agentic AI Systems</title>
+      <title>R+AI: Enterprise AI Governance: Privacy, Zero Trust, Observability in Agentic AI Systems</title>
       <guid isPermaLink="false">yt:_458G8tHUAE</guid>
       <link>https://www.youtube.com/watch?v=_458G8tHUAE</link>
       <pubDate>Tue, 17 Nov 2026 20:11:14 +0000</pubDate>

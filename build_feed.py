@@ -13,6 +13,9 @@ from email.utils import format_datetime
 MAX_EPISODES = 20  # per source
 PLAYLIST_SOURCES = {"PLNjMehEh2qT0": "posit::conf(2026)"}
 DEFAULT_SOURCE = "R Consortium"
+# Prepended to episode titles. A trailing "| <suffix>" is stripped from titles.
+TITLE_PREFIX = {"posit::conf(2026)": ("Posit::conf: ", "| posit::conf(2026)"),
+                "R Consortium": ("R+AI: ", None)}
 
 owner, repo = sys.argv[1], sys.argv[2]
 tag = "episodes"
@@ -41,6 +44,11 @@ for info_path in glob.glob("audio/*.info.json"):
         files=[info_path, mp3],
         source=PLAYLIST_SOURCES.get(info.get("playlist_id"), DEFAULT_SOURCE),
     ))
+    prefix, suffix = TITLE_PREFIX.get(eps[-1]["source"], ("", None))
+    t = eps[-1]["title"]
+    if suffix and t.endswith(suffix):
+        t = t[: -len(suffix)].rstrip()
+    eps[-1]["title"] = prefix + t
 eps.sort(key=lambda e: e["pub"], reverse=True)
 
 # Prune anything beyond the newest MAX_EPISODES of each source.
