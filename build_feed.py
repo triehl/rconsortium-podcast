@@ -83,7 +83,7 @@ art = f"{site}/cover.jpg"
 feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0">
   <channel>
-    <title>R Consortium + posit::conf (unofficial audio)</title>
+    <title>R Conferences Audio</title>
     <link>https://www.youtube.com/@rconsortium</link>
     <atom:link href="{site}/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Personal audio-only feed of R Consortium and posit::conf(2026) YouTube talks.</description>
@@ -94,7 +94,7 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
     <podcast:block>yes</podcast:block>
     <googleplay:block>yes</googleplay:block>
     <itunes:image href="{e(art)}"/>
-    <image><url>{e(art)}</url><title>R Consortium + posit::conf (unofficial audio)</title><link>https://www.youtube.com/@rconsortium</link></image>
+    <image><url>{e(art)}</url><title>R Conferences Audio</title><link>https://www.youtube.com/@rconsortium</link></image>
 {chr(10).join(items)}
   </channel>
 </rss>
